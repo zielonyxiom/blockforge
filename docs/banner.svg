@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="310" viewBox="0 0 1280 310" role="img" aria-label="BlockForge: a local 3D modeling tool for block-built, stud-style models.">
+<title>BlockForge: a local 3D modeling tool for block-built, stud-style models.</title>
+<rect width="1280" height="310" fill="#000000"/>
+<g font-family="Consolas, 'Lucida Console', 'Courier New', monospace" font-size="16">
+<text x="28" y="34" fill="#33ff33" xml:space="preserve">C:\Users\you\blockforge&gt; npm start</text>
+<text x="28" y="56" fill="#33ff33" xml:space="preserve"></text>
+<text x="28" y="78" fill="#33ff33" xml:space="preserve">  BlockForge running -&gt;  http://localhost:5177</text>
+<text x="28" y="100" fill="#33ff33" xml:space="preserve"></text>
+<text x="28" y="122" fill="#33ff33" xml:space="preserve">BLOCKFORGE</text>
+<text x="28" y="144" fill="#33ff33" xml:space="preserve"></text>
+<text x="28" y="166" fill="#33ff33" xml:space="preserve">  Local 3D modeling tool for block-built, stud-style models.</text>
+<text x="28" y="188" fill="#33ff33" xml:space="preserve">  Start from a picture or a blank scene, build the model from parts</text>
+<text x="28" y="210" fill="#33ff33" xml:space="preserve">  in the browser editor, check it against the reference, and export</text>
+<text x="28" y="232" fill="#33ff33" xml:space="preserve">  it to Roblox Studio or any 3D tool.</text>
+<text x="28" y="254" fill="#33ff33" xml:space="preserve"></text>
+<text x="28" y="276" fill="#33ff33" xml:space="preserve">C:\Users\you\blockforge&gt; █</text>
+<text x="840" y="34" fill="#33ff33" xml:space="preserve">+--------------------------------------+</text>
+<text x="840" y="56" fill="#33ff33" xml:space="preserve">|              blockforge              |</text>
+<text x="840" y="78" fill="#33ff33" xml:space="preserve">+--------------------------------------+</text>
+<text x="840" y="100" fill="#33ff33" xml:space="preserve">| type         3D modeling tool        |</text>
+<text x="840" y="122" fill="#33ff33" xml:space="preserve">| written in   JavaScript, three.js    |</text>
+<text x="840" y="144" fill="#33ff33" xml:space="preserve">| runs on      local server, browser   |</text>
+<text x="840" y="166" fill="#33ff33" xml:space="preserve">| exports      .rbxmx  GLB  OBJ        |</text>
+<text x="840" y="188" fill="#33ff33" xml:space="preserve">| version      2.0.0                   |</text>
+<text x="840" y="210" fill="#33ff33" xml:space="preserve">| license      MIT                     |</text>
+<text x="840" y="232" fill="#33ff33" xml:space="preserve">+--------------------------------------+</text>
+</g>
+</svg>

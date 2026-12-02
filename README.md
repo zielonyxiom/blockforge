@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg" /><img src="docs/banner-light.svg" width="100%" alt="BlockForge: a local 3D modeling tool for block-built, stud-style models, with export to Roblox Studio." /></picture>
+  <img src="docs/banner.svg" width="100%" alt="BlockForge: a local 3D modeling tool for block-built, stud-style models, with export to Roblox Studio." />
 </p>
 
 <p align="center">
